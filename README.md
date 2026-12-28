@@ -6,6 +6,16 @@ Dan Dare: Pilot of the Future, the 1986 ZX Spectrum game by the Gang of Five for
 
 The Mekon's asteroid is on its way to Earth. Find the five parts of the self-destruct key, bring them one at a time to the self-destruct system, and be back at the ship before the clock is at zero.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Dan Dare Enhancer](https://spun.nextbestnetwork.com/catalogue/12m8hj). On a Next with SPUN:
+
+```
+.spun get 12m8hj
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/12m8hj/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/dan_dare](https://www.stalepixels.com/dev/spooge/dan_dare/).
+
 ## What you need
 
 - A ZX Spectrum Next, with 1 MB or 2 MB.
