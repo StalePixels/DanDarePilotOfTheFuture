@@ -1,0 +1,7 @@
+view.c
+place.c
+text.c
+panel.c
+people.c
+scenes.c
+blit.asm
